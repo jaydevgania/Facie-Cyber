@@ -1,0 +1,199 @@
+[2025-07-01 18:38:08] 🚨 THREAT DETECTED from 192.168.1.50
+[2025-07-01 18:38:08] 🔒 IP 192.168.1.50 quarantined
+[2025-07-01 18:39:37] 🚨 THREAT DETECTED from 192.168.1.50
+[2025-07-01 18:39:37] 🔒 IP 192.168.1.50 quarantined
+[2025-07-01 18:40:41] 🚨 THREAT DETECTED from 192.168.1.50
+[2025-07-01 18:40:41] 🔒 IP 192.168.1.50 quarantined
+[2025-07-02 23:51:25] 
+⚔️  FACIE BATTLE ROUND 1
+[2025-07-02 23:51:25] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:51:25] ❌ Blue Team: Missed detection from 192.168.1.62
+[2025-07-02 23:51:27] 
+⚔️  FACIE BATTLE ROUND 2
+[2025-07-02 23:51:27] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:51:27] ❌ Blue Team: Missed detection from 192.168.1.86
+[2025-07-02 23:51:29] 
+⚔️  FACIE BATTLE ROUND 3
+[2025-07-02 23:51:29] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:51:29] ❌ Blue Team: Missed detection from 192.168.1.31
+[2025-07-02 23:51:31] 
+⚔️  FACIE BATTLE ROUND 4
+[2025-07-02 23:51:31] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:51:31] ❌ Blue Team: Missed detection from 192.168.1.100
+[2025-07-02 23:51:33] 
+⚔️  FACIE BATTLE ROUND 5
+[2025-07-02 23:51:33] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:51:33] ❌ Blue Team: Missed detection from 192.168.1.18
+[2025-07-02 23:51:35] 
+🏁 Simulation Complete
+[2025-07-02 23:51:35] Blue Team Wins: 0
+[2025-07-02 23:53:43] 
+⚔️  FACIE BATTLE ROUND 1
+[2025-07-02 23:53:43] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:53:43] ❌ Blue Team: Missed detection from 192.168.1.97
+[2025-07-02 23:53:45] 
+⚔️  FACIE BATTLE ROUND 2
+[2025-07-02 23:53:45] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:53:45] ✅ Blue Team: Detected threat from 192.168.1.80
+[2025-07-02 23:53:45] 🚨 THREAT DETECTED from 192.168.1.80
+[2025-07-02 23:53:45] 🔒 IP 192.168.1.80 quarantined
+[2025-07-02 23:53:47] 
+⚔️  FACIE BATTLE ROUND 3
+[2025-07-02 23:53:47] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:53:47] ❌ Blue Team: Missed detection from 192.168.1.11
+[2025-07-02 23:53:49] 
+⚔️  FACIE BATTLE ROUND 4
+[2025-07-02 23:53:49] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:53:50] ✅ Blue Team: Detected threat from 192.168.1.39
+[2025-07-02 23:53:50] 🚨 THREAT DETECTED from 192.168.1.39
+[2025-07-02 23:53:50] 🔒 IP 192.168.1.39 quarantined
+[2025-07-02 23:53:52] 
+⚔️  FACIE BATTLE ROUND 5
+[2025-07-02 23:53:52] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:53:52] ✅ Blue Team: Detected threat from 192.168.1.51
+[2025-07-02 23:53:52] 🚨 THREAT DETECTED from 192.168.1.51
+[2025-07-02 23:53:52] 🔒 IP 192.168.1.51 quarantined
+[2025-07-02 23:53:54] 
+🏁 Simulation Complete
+[2025-07-02 23:53:54] Blue Team Wins: 3
+[2025-07-02 23:58:22] 
+⚔️  FACIE BATTLE ROUND 1
+[2025-07-02 23:58:22] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:58:22] ❌ Blue Team: Missed detection from 192.168.1.37
+[2025-07-02 23:58:24] 
+⚔️  FACIE BATTLE ROUND 2
+[2025-07-02 23:58:24] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:58:24] ✅ Blue Team: Detected threat from 192.168.1.53
+[2025-07-02 23:58:24] 🚨 THREAT DETECTED from 192.168.1.53
+[2025-07-02 23:58:24] 🔒 IP 192.168.1.53 quarantined
+[2025-07-02 23:58:26] 
+⚔️  FACIE BATTLE ROUND 3
+[2025-07-02 23:58:26] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:58:26] ❌ Blue Team: Missed detection from 192.168.1.28
+[2025-07-02 23:58:28] 
+⚔️  FACIE BATTLE ROUND 4
+[2025-07-02 23:58:28] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:58:28] ✅ Blue Team: Detected threat from 192.168.1.20
+[2025-07-02 23:58:28] 🚨 THREAT DETECTED from 192.168.1.20
+[2025-07-02 23:58:28] 🔒 IP 192.168.1.20 quarantined
+[2025-07-02 23:58:30] 
+⚔️  FACIE BATTLE ROUND 5
+[2025-07-02 23:58:30] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-02 23:58:30] ✅ Blue Team: Detected threat from 192.168.1.44
+[2025-07-02 23:58:30] 🚨 THREAT DETECTED from 192.168.1.44
+[2025-07-02 23:58:30] 🔒 IP 192.168.1.44 quarantined
+[2025-07-02 23:58:32] 
+🏁 Simulation Complete
+[2025-07-02 23:58:32] Blue Team Wins: 3
+[2025-07-02 23:58:32] 
+📈 FACIE AI LEARNING STATS
+[2025-07-02 23:58:32] Red_win: 2
+[2025-07-02 23:58:32] Blue_lose: 2
+[2025-07-02 23:58:32] Blue_win: 3
+[2025-07-02 23:58:32] Red_lose: 3
+[2025-07-03 00:00:51] 
+⚔️  FACIE BATTLE ROUND 1
+[2025-07-03 00:00:51] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 00:00:51] ❌ Blue Team: Missed detection from 192.168.1.62
+[2025-07-03 00:00:53] 
+⚔️  FACIE BATTLE ROUND 2
+[2025-07-03 00:00:53] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 00:00:53] ❌ Blue Team: Missed detection from 192.168.1.59
+[2025-07-03 00:00:55] 
+⚔️  FACIE BATTLE ROUND 3
+[2025-07-03 00:00:55] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 00:00:55] ❌ Blue Team: Missed detection from 192.168.1.90
+[2025-07-03 00:00:57] 
+⚔️  FACIE BATTLE ROUND 4
+[2025-07-03 00:00:57] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 00:00:57] ❌ Blue Team: Missed detection from 192.168.1.42
+[2025-07-03 00:00:59] 
+⚔️  FACIE BATTLE ROUND 5
+[2025-07-03 00:00:59] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 00:00:59] ❌ Blue Team: Missed detection from 192.168.1.86
+[2025-07-03 00:01:01] 
+🏁 Simulation Complete
+[2025-07-03 00:01:01] Blue Team Wins: 0
+[2025-07-03 00:01:01] 
+📈 FACIE AI LEARNING STATS (Weighted Q-Table)
+[2025-07-03 00:01:01] Red_win: 27
+[2025-07-03 00:01:01] Blue_lose: -8
+[2025-07-03 00:01:01] Blue_win: 3
+[2025-07-03 00:01:01] Red_lose: 3
+[2025-07-03 00:01:01] 📊 Blue Score: -10
+[2025-07-03 00:02:09] 
+⚔️  FACIE BATTLE ROUND 1
+[2025-07-03 00:02:09] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 00:02:09] ❌ Blue Team: Missed detection from 192.168.1.66
+[2025-07-03 00:02:11] 
+⚔️  FACIE BATTLE ROUND 2
+[2025-07-03 00:02:11] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 00:02:11] [ERROR] Detection failed: X has 1 features, but IsolationForest is expecting 6 features as input.
+[2025-07-03 00:02:13] 
+⚔️  FACIE BATTLE ROUND 3
+[2025-07-03 00:02:13] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 00:02:13] [ERROR] Detection failed: X has 1 features, but IsolationForest is expecting 6 features as input.
+[2025-07-03 00:02:15] 
+⚔️  FACIE BATTLE ROUND 4
+[2025-07-03 00:02:15] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 00:02:15] ❌ Blue Team: Missed detection from 192.168.1.10
+[2025-07-03 00:02:17] 
+⚔️  FACIE BATTLE ROUND 5
+[2025-07-03 00:02:17] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 00:02:17] ❌ Blue Team: Missed detection from 192.168.1.20
+[2025-07-03 00:02:19] 
+🏁 Simulation Complete
+[2025-07-03 00:02:19] Blue Team Wins: 0
+[2025-07-03 00:02:19] 
+📈 FACIE AI LEARNING STATS (Weighted Q-Table)
+[2025-07-03 00:02:19] Red_win: 42
+[2025-07-03 00:02:19] Blue_lose: -14
+[2025-07-03 00:02:19] Blue_win: 3
+[2025-07-03 00:02:19] Red_lose: 3
+[2025-07-03 00:02:19] 📊 Blue Score: -16
+[2025-07-03 20:27:15] 
+⚔️  FACIE BATTLE ROUND 1
+[2025-07-03 20:27:15] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 20:27:15] ❌ Blue Team: Missed detection from 192.168.1.98
+[2025-07-03 20:27:17] 
+⚔️  FACIE BATTLE ROUND 2
+[2025-07-03 20:27:17] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 20:27:17] [ERROR] Detection failed: X has 1 features, but IsolationForest is expecting 6 features as input.
+[2025-07-03 20:27:19] 
+⚔️  FACIE BATTLE ROUND 3
+[2025-07-03 20:27:19] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 20:27:19] [ERROR] Detection failed: X has 1 features, but IsolationForest is expecting 6 features as input.
+[2025-07-03 20:27:21] 
+⚔️  FACIE BATTLE ROUND 4
+[2025-07-03 20:27:21] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 20:27:21] [ERROR] Detection failed: X has 1 features, but IsolationForest is expecting 6 features as input.
+[2025-07-03 20:27:23] 
+⚔️  FACIE BATTLE ROUND 5
+[2025-07-03 20:27:23] 🛡️ Blue Team: Evaluating traffic...
+[2025-07-03 20:27:23] [ERROR] Detection failed: X has 1 features, but IsolationForest is expecting 6 features as input.
+[2025-07-03 20:27:25] 
+🏁 Simulation Complete
+[2025-07-03 20:27:25] Blue Team Wins: 0
+[2025-07-03 20:27:25] 
+📈 FACIE AI LEARNING STATS (Weighted Q-Table)
+[2025-07-03 20:27:25] Red_win: 47
+[2025-07-03 20:27:25] Blue_lose: -16
+[2025-07-03 20:27:25] Blue_win: 3
+[2025-07-03 20:27:25] Red_lose: 3
+[2025-07-03 20:27:25] 📊 Blue Score: -18
+[2025-07-14 00:36:47] ✅ Normal behavior from 192.168.1.116
+[2025-07-14 00:38:26] ✅ Normal behavior from 192.168.1.148
+[2025-07-14 00:38:28] ✅ Normal behavior from 192.168.1.194
+[2025-07-14 00:38:30] ✅ Normal behavior from 192.168.1.88
+[2025-07-14 00:38:32] ✅ Normal behavior from 192.168.1.73
+[2025-07-14 00:38:34] ✅ Normal behavior from 192.168.1.138
+[2025-07-14 00:41:35] ✅ Normal behavior from 192.168.1.5
+[2025-07-14 00:41:37] ✅ Normal behavior from 192.168.1.143
+[2025-07-14 00:41:39] ✅ Normal behavior from 192.168.1.132
+[2025-07-14 00:41:41] ✅ Normal behavior from 192.168.1.154
+[2025-07-14 00:41:43] ✅ Normal behavior from 192.168.1.241
+[2025-09-02 10:57:45] ✅ Normal behavior from 192.168.1.18
+[2025-09-02 10:57:47] ✅ Normal behavior from 192.168.1.251
+[2025-09-02 10:57:49] ✅ Normal behavior from 192.168.1.159
+[2025-09-02 10:57:51] ✅ Normal behavior from 192.168.1.17
+[2025-09-02 10:57:54] ✅ Normal behavior from 192.168.1.215
